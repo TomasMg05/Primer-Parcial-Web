@@ -2,20 +2,19 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Notas del Estudiante</title>
+  <title>Notas</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="notas-container">
-    <header>
-      <h2 id="nombreEstudiante"></h2>
-      <p id="codigoEstudiante"></p>
-      <p id="promedio"></p>
-      <button id="logoutBtn">Cerrar Sesión</button>
-    </header>
+  <div class="container">
+    <h2>Panel de Notas</h2>
+    <p><strong>Código:</strong> <span id="codigo"></span></p>
+    <p><strong>Nombre:</strong> <span id="nombre"></span></p>
+    <p><strong>Promedio Ponderado:</strong> <span id="promedio"></span></p>
 
-    <table>
+    <button id="logout">Cerrar Sesión</button>
+
+    <table id="tabla-notas" border="1">
       <thead>
         <tr>
           <th>Asignatura</th>
@@ -27,10 +26,9 @@
           <th>Definitiva</th>
         </tr>
       </thead>
-      <tbody id="tablaNotas"></tbody>
+      <tbody></tbody>
     </table>
   </div>
-
   <script src="notas.js"></script>
 </body>
 </html>
